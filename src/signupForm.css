@@ -1,0 +1,36 @@
+.heading{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+input{
+    padding: 10px;
+    border-radius: 4px;
+}
+
+label{
+    padding: 10px;
+}
+
+label::after {
+    content: ":"; /* adds colon */
+    margin-left: 2px; /* small space after label text */
+}
+
+.field{
+    margin-bottom: 20px;
+}
+
+p.error{
+    padding: 0px 10px;
+    font-size: 12px;
+}
+
+button{
+    border: 1px solid black;
+    margin-left: 10px;
+    border-radius: 4px;
+    &:hover{
+        background-color: gray;
+    }
+}
